@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>拾光修复 · 老照片修复小店</title>
+  <meta name="description" content="拾光修复，一间修补记忆的小店：老照片修复、黑白上色、模糊人脸增强、全家福合成。">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="home">
+
+  <!-- 装饰用 SVG：修复案例的示意画面 -->
+  <svg class="svg-defs" aria-hidden="true" focusable="false" width="0" height="0">
+    <defs>
+      <linearGradient id="g-a" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#f0d7ad"/>
+        <stop offset="0.55" stop-color="#d9b183"/>
+        <stop offset="1" stop-color="#b98c5f"/>
+      </linearGradient>
+      <linearGradient id="g-b" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#e8d3b0"/>
+        <stop offset="0.6" stop-color="#c9a47c"/>
+        <stop offset="1" stop-color="#a9835d"/>
+      </linearGradient>
+      <linearGradient id="g-c" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#ead8b8"/>
+        <stop offset="0.6" stop-color="#cfb38b"/>
+        <stop offset="1" stop-color="#b08f68"/>
+      </linearGradient>
+    </defs>
+    <symbol id="scene-a" viewBox="0 0 400 300">
+      <rect width="400" height="300" fill="url(#g-a)"/>
+      <circle cx="296" cy="84" r="36" fill="#f4dcae" opacity="0.9"/>
+      <path d="M0 198 L84 140 L146 182 L230 114 L318 178 L400 142 V300 H0Z" fill="#8f6c4a"/>
+      <path d="M0 234 C70 208 132 216 198 238 C262 260 330 238 400 222 V300 H0Z" fill="#6f5137"/>
+      <path d="M0 216 C70 198 152 206 222 224 C292 242 352 226 400 214" fill="none" stroke="#c49a6c" stroke-width="2" opacity="0.5"/>
+      <g stroke="#5a4230" stroke-width="3" opacity="0.65">
+        <path d="M40 262 V232 M74 260 V228 M108 258 V226"/>
+        <path d="M26 240 H122 M26 252 H122"/>
+      </g>
+    </symbol>
+    <symbol id="scene-b" viewBox="0 0 400 300">
+      <rect width="400" height="300" fill="url(#g-b)"/>
+      <circle cx="72" cy="64" r="46" fill="#f0d9b4" opacity="0.55"/>
+      <path d="M84 300 C92 226 140 192 200 192 C260 192 308 226 316 300Z" fill="#7a5c44"/>
+      <path d="M146 116 C146 60 254 60 254 116 L258 170 C246 202 222 214 200 214 C178 214 154 202 142 170Z" fill="#43332a"/>
+      <ellipse cx="200" cy="128" rx="42" ry="52" fill="#dfb890"/>
+      <path d="M156 104 C166 72 234 72 244 104 C228 94 172 94 156 104Z" fill="#43332a"/>
+      <path d="M176 152 C188 160 212 160 224 152" fill="none" stroke="#a97e5c" stroke-width="2" opacity="0.6"/>
+      <path d="M168 196 L232 196 L244 226 L156 226Z" fill="#d9c2a0"/>
+    </symbol>
+    <symbol id="scene-c" viewBox="0 0 400 300">
+      <rect width="400" height="300" fill="url(#g-c)"/>
+      <circle cx="88" cy="70" r="30" fill="#f4deb4"/>
+      <path d="M0 208 C80 180 160 190 240 208 C310 224 360 212 400 202 V300 H0Z" fill="#7d6a4e"/>
+      <rect x="230" y="142" width="96" height="92" fill="#c9a67c"/>
+      <path d="M214 142 L278 100 L342 142Z" fill="#6b4f39"/>
+      <rect x="262" y="176" width="22" height="30" fill="#6b4f39"/>
+      <rect x="292" y="176" width="20" height="22" fill="#e7d2ae"/>
+      <circle cx="128" cy="196" r="34" fill="#5e7a52"/>
+      <circle cx="104" cy="216" r="22" fill="#526e49"/>
+      <circle cx="150" cy="220" r="20" fill="#526e49"/>
+      <rect x="122" y="208" width="12" height="60" fill="#4c3a2b"/>
+      <rect x="70" y="248" width="130" height="8" fill="#3f3125"/>
+      <path d="M90 256 V300 M182 256 V300" stroke="#3f3125" stroke-width="6"/>
+    </symbol>
+  </svg>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="拾光修复 首页">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-text">
+          <span class="brand-cn">拾光修复</span>
+          <small>SHIGUANG PHOTO STUDIO</small>
+        </span>
+      </a>
+      <nav class="nav" aria-label="主导航">
+        <a href="#services">修复服务</a>
+        <a href="#process">修复流程</a>
+        <a href="#cases">修复案例</a>
+        <a href="#faq">常见问题</a>
+      </nav>
+      <form class="search" id="search-form" role="search" autocomplete="off">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+          <circle cx="11" cy="11" r="7"/>
+          <path d="M20 20l-3.5-3.5"/>
+        </svg>
+        <input id="search-input" type="search" placeholder="搜索…" aria-label="站内搜索" spellcheck="false">
+        <p class="search-hint" id="search-hint" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">Photo Restoration Studio</p>
+          <h1>让旧时光，<br>重新清晰。</h1>
+          <p class="lead">褪色、折痕、模糊、破损——那些被时间磨掉的部分，我们一帧一帧替你补回来。留住面容，也留住回不去的日子。</p>
+          <div class="hero-actions">
+            <a class="btn btn-solid" href="#services">查看修复服务</a>
+            <button class="btn btn-ghost" type="button" data-open-chat>咨询客服</button>
+          </div>
+          <div class="hero-stats">
+            <div class="stat"><b>10 年+</b><span>修复经验</span></div>
+            <div class="stat"><b>3,200+</b><span>张照片重获清晰</span></div>
+            <div class="stat"><b>4.9</b><span>客人评分</span></div>
+          </div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="photo-frame frame-back">
+            <svg viewBox="0 0 400 300"><use href="#scene-b"/></svg>
+            <span class="frame-caption">1976 · 外婆的合影</span>
+          </div>
+          <div class="photo-frame frame-front">
+            <svg viewBox="0 0 400 300"><use href="#scene-a"/></svg>
+            <span class="frame-caption">1998 · 老屋后的山</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 修复服务 -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-index">01 / SERVICES</p>
+            <h2>每一道裂痕，都有被抚平的方式。</h2>
+          </div>
+          <p class="section-note">按张计费，先看样再付款。修不满意，免费调整一次。</p>
+        </div>
+        <div class="service-grid">
+          <article class="service">
+            <span class="no">01</span>
+            <h3>老照片修复</h3>
+            <p>折痕、撕裂、水渍、霉斑，逐处手工修补，还原画面完整性。</p>
+            <span class="price">¥68<small> / 张起</small></span>
+          </article>
+          <article class="service">
+            <span class="no">02</span>
+            <h3>黑白上色</h3>
+            <p>依据年代、服饰与场景，为黑白照片还原自然柔和的色调。</p>
+            <span class="price">¥98<small> / 张起</small></span>
+          </article>
+          <article class="service">
+            <span class="no">03</span>
+            <h3>模糊人脸增强</h3>
+            <p>重建五官细节，保留本人特征，让失焦的合影重新认得出来。</p>
+            <span class="price">¥128<small> / 张起</small></span>
+          </article>
+          <article class="service">
+            <span class="no">04</span>
+            <h3>全家福合成</h3>
+            <p>把不同时期的家人照片合到一张画面里，补上没来得及拍的那张合影。</p>
+            <span class="price">¥168<small> / 张起</small></span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 修复流程 -->
+    <section class="section" id="process">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-index">02 / PROCESS</p>
+            <h2>四步，把记忆交还给你。</h2>
+          </div>
+        </div>
+        <div class="process-grid">
+          <div class="step">
+            <span class="num">01</span>
+            <h3>发送照片</h3>
+            <p>手机翻拍或扫描件均可，越清晰越好。原图只用于本次修复。</p>
+          </div>
+          <div class="step">
+            <span class="num">02</span>
+            <h3>评估报价</h3>
+            <p>1 个工作日内给出修复方案与费用，确认后再开工。</p>
+          </div>
+          <div class="step">
+            <span class="num">03</span>
+            <h3>手工精修</h3>
+            <p>普通修复 3–5 个工作日，破损复杂的会多花几天。</p>
+          </div>
+          <div class="step">
+            <span class="num">04</span>
+            <h3>交付存档</h3>
+            <p>交付高清电子版，可另加冲印与装框，满意再付尾款。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 修复案例 -->
+    <section class="section" id="cases">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-index">03 / CASES</p>
+            <h2>有些瞬间，值得再清晰一次。</h2>
+          </div>
+          <p class="section-note">悬停或轻点图片，查看修复前后对比。以下为效果示意。</p>
+        </div>
+        <div class="case-grid">
+          <article class="case">
+            <div class="ba" role="button" tabindex="0" aria-label="山脚下的老屋：查看修复前后对比">
+              <div class="layer after"><svg viewBox="0 0 400 300"><use href="#scene-a"/></svg></div>
+              <div class="layer before"><svg viewBox="0 0 400 300"><use href="#scene-a"/></svg></div>
+              <span class="chip">修复前</span>
+              <span class="chip chip-after">修复后</span>
+            </div>
+            <div class="case-body">
+              <h3>山脚下的老屋</h3>
+              <p>去除折痕与泛黄，找回天空的层次。</p>
+            </div>
+          </article>
+          <article class="case">
+            <div class="ba" role="button" tabindex="0" aria-label="外婆的合影：查看修复前后对比">
+              <div class="layer after"><svg viewBox="0 0 400 300"><use href="#scene-b"/></svg></div>
+              <div class="layer before"><svg viewBox="0 0 400 300"><use href="#scene-b"/></svg></div>
+              <span class="chip">修复前</span>
+              <span class="chip chip-after">修复后</span>
+            </div>
+            <div class="case-body">
+              <h3>外婆的合影</h3>
+              <p>修补撕裂与霉斑，让面容重新清晰。</p>
+            </div>
+          </article>
+          <article class="case">
+            <div class="ba" role="button" tabindex="0" aria-label="院子里的夏天：查看修复前后对比">
+              <div class="layer after"><svg viewBox="0 0 400 300"><use href="#scene-c"/></svg></div>
+              <div class="layer before"><svg viewBox="0 0 400 300"><use href="#scene-c"/></svg></div>
+              <span class="chip">修复前</span>
+              <span class="chip chip-after">修复后</span>
+            </div>
+            <div class="case-body">
+              <h3>院子里的夏天</h3>
+              <p>找回层次与细节，老院子又亮了起来。</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 常见问题 -->
+    <section class="section" id="faq">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-index">04 / FAQ</p>
+            <h2>你可能还想问。</h2>
+          </div>
+        </div>
+        <div class="faq-list">
+          <details open>
+            <summary>修复一张照片大概需要多久？</summary>
+            <p>普通修复 3–5 个工作日；破损严重或需要上色的照片约 5–7 个工作日。具体时间会在评估时一起告诉你。</p>
+          </details>
+          <details>
+            <summary>照片已经很模糊了，还能修吗？</summary>
+            <p>大部分可以。模糊人脸会依据原有五官轮廓做细节重建，尽量保留本人特征。破损极其严重、五官大面积缺失的照片，会先给你看效果再决定。</p>
+          </details>
+          <details>
+            <summary>可以先看效果再付钱吗？</summary>
+            <p>可以。评估报价后先付一半定金，修复完成后发预览图，确认满意再付尾款，并交付无水印高清原图。</p>
+          </details>
+          <details>
+            <summary>我的照片会被用在别的地方吗？</summary>
+            <p>不会。原图与成品只用于本次修复，确认交付后 30 天内删除留档，除非你另行同意用于案例展示。</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta">
+      <div class="container cta-inner">
+        <div>
+          <p class="section-index">READY WHEN YOU ARE</p>
+          <h2>把它交给我们，慢慢修好。</h2>
+        </div>
+        <button class="btn btn-light" type="button" data-open-chat>联系客服咨询</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-brand">拾光修复 · SHIGUANG</p>
+      <p class="footer-copy">© 2014–2026 拾光修复 · 概念演示站点</p>
+      <a class="footer-link" href="archive.html">咨询记录归档 #2014 ↗</a>
+    </div>
+  </footer>
+
+  <!-- 客服浮窗 -->
+  <div class="chat" id="chat">
+    <div class="chat-panel" id="chat-panel" hidden>
+      <div class="chat-head">
+        <div>
+          <strong>在线咨询</strong>
+          <span class="chat-status"><i></i>客服已下线</span>
+        </div>
+        <button class="chat-close" id="chat-close" type="button" aria-label="关闭客服窗口">×</button>
+      </div>
+      <div class="chat-body" id="chat-body" aria-live="polite">
+        <div class="msg shop">
+          <div class="bubble">您好，这里是拾光修复～客服已下线，有需要可以先留言。</div>
+        </div>
+      </div>
+      <form class="chat-form" id="chat-form">
+        <input id="chat-input" type="text" placeholder="输入你想说的话…" autocomplete="off" maxlength="200" aria-label="输入咨询内容">
+        <button type="submit">发送</button>
+      </form>
+    </div>
+    <button class="chat-fab" id="chat-fab" type="button" aria-label="打开客服咨询" aria-expanded="false" aria-controls="chat-panel">
+      <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+        <path d="M21 12a8 8 0 0 1-8 8H5l-2 2V12a8 8 0 0 1 8-8h2a8 8 0 0 1 8 8Z"/>
+        <path d="M8 11h.01M12 11h.01M16 11h.01"/>
+      </svg>
+      <span>客服</span>
+    </button>
+  </div>
+
+  <script src="assets/app.js" defer></script>
+</body>
+</html>
